@@ -41,7 +41,7 @@ Saya senang bereksperimen, belajar dari proses, dan terus meningkatkan kemampuan
 
 | Proyek | Tentang |
 | --- | --- |
-| 🚀 **Hextrain** | Salah satu proyek yang sedang saya kerjakan. |
+| 🚀 **SteamComotive** | Salah satu proyek yang sedang saya kerjakan. |
 | 🎮 **Python Games** | Eksperimen dan latihan membuat game dengan Python. |
 
 ## 📊 Statistik GitHub
